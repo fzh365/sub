@@ -8,5 +8,10 @@ payload:
   - 'PROCESS-PATH-REGEX,(?i).*FlClash.*'
   - 'PROCESS-PATH-REGEX,(?i).*\\Google\\Chrome\\Application\\.*'
   - 'PROCESS-PATH-REGEX,(?i).*\\Steam\\.*'
+  #AIGC
   - 'PROCESS-PATH-REGEX,(?i).*Antigravity.*'
+  - PROCESS-NAME,claude.exe
   - PROCESS-NAME,agy.exe
+  - 'PROCESS-PATH-REGEX,(?i).*\\.grok\\.*'
+  - 'PROCESS-PATH-REGEX,(?i).*\\Grok Bot\\.*'
+  - 'PROCESS-PATH-REGEX,(?i).*\\OpenAI\\Codex\\.*'
