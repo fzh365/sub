@@ -6,7 +6,7 @@ payload:
   #FlClash
   - IN-PORT,7890
   - 'PROCESS-PATH-REGEX,(?i).*FlClash.*'
-  - 'PROCESS-PATH-REGEX,(?i).*\\Google\\Chrome\\Application\\.*'
+  - 'PROCESS-PATH-REGEX,(?i).*\\Google\\.*'
   - 'PROCESS-PATH-REGEX,(?i).*\\Steam\\.*'
   #AIGC
   - PROCESS-NAME,claude.exe
